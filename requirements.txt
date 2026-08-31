@@ -1,0 +1,8 @@
+# Core application dependencies
+pyside6>=6.5.0, <7.0.0
+
+# Packaging tools
+pyinstaller>=6.0.0, <7.0.0
+
+# PDF Report Generation
+reportlab>=4.0.0

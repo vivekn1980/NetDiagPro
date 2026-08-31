@@ -1,0 +1,7 @@
+Product: NetDiagPro
+Version: v1.0.0
+File: NetDiagPro.exe
+SHA-256: 22CDE44661F5F2A0541232780BAB40EDFB5F2AAFB4D5A0E6F82AAD2AC367835A
+Platform: Windows 10/11 x64
+Release Date: 2026-08-30
+Test Baseline: 340 / 340 PASS
